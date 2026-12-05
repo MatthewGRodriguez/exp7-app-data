@@ -1,0 +1,36 @@
+{
+ "format": "exp7-view/3",
+ "id": "view1",
+ "name": "New View",
+ "layers": [
+  {
+   "id": "layer1",
+   "name": "Layer 1",
+   "box": {
+    "x": 0.78,
+    "y": 0.36,
+    "w": 319.5,
+    "h": 319.5,
+    "turn": 0
+   },
+   "art": [
+    {
+     "name": "views/pack.json",
+     "sha256": "4ba9384788448d18ecf72e675c4f07d89f63ad62630929d6be0201755ed6941c"
+    },
+    {
+     "name": "views/layer.svg",
+     "sha256": "33a4711e1e0a56d7d0e6816b46b2f753cc5e37a323d93523885c0f1ab8541329"
+    },
+    {
+     "name": "views/placed.svg",
+     "sha256": "2e9dac9d41743a9f347fa49da251908159a3a50b0c7a45deeb0d99a55b4ca758"
+    },
+    {
+     "name": "views/placed.png",
+     "sha256": "bb72896ad1bdf61000d30b5087987bb648f893250e68956f162c24fa64c3a94d"
+    }
+   ]
+  }
+ ]
+}
