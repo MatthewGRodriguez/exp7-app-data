@@ -46,7 +46,7 @@
    "id": "calendar",
    "name": "Calendar",
    "box": {
-    "x": 0,
+    "x": -20,
     "y": 360,
     "w": 390,
     "h": 280,
