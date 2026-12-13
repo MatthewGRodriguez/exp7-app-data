@@ -1,0 +1,72 @@
+{
+ "format": "exp7-view/5",
+ "id": "app1",
+ "name": "Budget Instance",
+ "layers": [
+  {
+   "id": "links",
+   "name": "Links",
+   "box": {
+    "x": 0,
+    "y": 748,
+    "w": 390,
+    "h": 175,
+    "turn": 0
+   },
+   "depth": 5,
+   "section": "links"
+  },
+  {
+   "id": "plan",
+   "name": "Plan",
+   "box": {
+    "x": 1.26,
+    "y": 19.2,
+    "w": 390,
+    "h": 168,
+    "turn": 0
+   },
+   "depth": 4,
+   "section": "plan"
+  },
+  {
+   "id": "agenda",
+   "name": "Agenda",
+   "box": {
+    "x": -7.79,
+    "y": 231.35,
+    "w": 390,
+    "h": 152,
+    "turn": 0
+   },
+   "depth": 3,
+   "section": "agenda"
+  },
+  {
+   "id": "calendar",
+   "name": "Calendar",
+   "box": {
+    "x": 5.43,
+    "y": 443.52,
+    "w": 390,
+    "h": 280,
+    "turn": 0.05
+   },
+   "depth": 2,
+   "section": "calendar"
+  },
+  {
+   "id": "page",
+   "name": "Page",
+   "box": {
+    "x": 47.78,
+    "y": 402.77,
+    "w": 390,
+    "h": 76,
+    "turn": 0
+   },
+   "depth": 1,
+   "section": "page"
+  }
+ ]
+}
