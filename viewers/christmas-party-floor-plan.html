@@ -15,8 +15,9 @@ const CONTENT=Object.freeze({
   repo:"exp7-app-data",
   kind:"pack",
   id:"christmasPartyFloorPlan",
-  ref:"main"
-  /* optional: path:"packs/christmasPartyFloorPlan.json" */
+  ref:"main",
+  zoom:true
+  /* optional: path:"packs/christmasPartyFloorPlan.json"; zoom:true turns on zoom and pan (platform 1.8.188 and later; older platforms ignore it) */
 });
 const PLATFORM=Object.freeze({owner:"MatthewGRodriguez",repo:"exp7-platform",ref:"main",manifest:"exp7-platform/release.json"});
 const MIN=[1,8,174],API="https://api.github.com",RAW="https://raw.githubusercontent.com",$=id=>document.getElementById(id);
@@ -73,7 +74,7 @@ function withConfig(text,cfg){const tag="<script>window.__exp7ViewerAck=null;win
  const d=/<!doctype html[^>]*>/i.exec(text);if(d)return text.slice(0,d.index+d[0].length)+tag+text.slice(d.index+d[0].length);return tag+text}
 function launch(text,meta){if(tooOld(meta.version)){bad("This viewer needs platform "+MIN.join(".")+" or later (got "+meta.version+").");return}
  const why=badContent(CONTENT);if(why){bad(why);return}
- const cfg={format:CONTENT.format,owner:CONTENT.owner,repo:CONTENT.repo,kind:CONTENT.kind,id:CONTENT.id||null,ref:CONTENT.ref||"main",path:CONTENT.path||null};
+ const cfg={format:CONTENT.format,owner:CONTENT.owner,repo:CONTENT.repo,kind:CONTENT.kind,id:CONTENT.id||null,ref:CONTENT.ref||"main",path:CONTENT.path||null,zoom:CONTENT.zoom===true};
  try{window.__exp7ViewerAck=null;window.__exp7Viewer=Object.freeze(cfg)}catch(e){}
  const page=withConfig(text,cfg);text=null;
  document.open();document.write(page);document.close();
