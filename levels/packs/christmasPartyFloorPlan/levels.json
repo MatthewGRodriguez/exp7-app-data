@@ -1,0 +1,78 @@
+{
+ "format": "exp7-levels/1",
+ "of": {
+  "path": "packs/christmasPartyFloorPlan.json",
+  "sha256": "36618dadd98db57c82ed2643d95b9d057f3adc953b8b9854e82b31747efba9da"
+ },
+ "reach": [
+  0,
+  0,
+  1860,
+  1200
+ ],
+ "levels": [
+  {
+   "scale": 1,
+   "file": "49bf97a24111828ba37d2adcdff2ac83f16050cf4916664038be7e12ad608811.jrdm.gz",
+   "sha256": "49bf97a24111828ba37d2adcdff2ac83f16050cf4916664038be7e12ad608811",
+   "bytes": 488641,
+   "raw": 3062776,
+   "w": 1984,
+   "h": 1324,
+   "ox": 62,
+   "oy": 62,
+   "ms": 334
+  },
+  {
+   "scale": 2,
+   "file": "83df1ca0d4609bc3197f6496ddb233ce9ec10106433b3c6412ebda2b793237d1.jrdm.gz",
+   "sha256": "83df1ca0d4609bc3197f6496ddb233ce9ec10106433b3c6412ebda2b793237d1",
+   "bytes": 593675,
+   "raw": 3728920,
+   "w": 3844,
+   "h": 2524,
+   "ox": 62,
+   "oy": 62,
+   "ms": 353
+  },
+  {
+   "scale": 4,
+   "file": "7822436a151ba9a6d4ba8823fb127f0c3fd1c4b5c6897a78d04563e1880dffd7.jrdm.gz",
+   "sha256": "7822436a151ba9a6d4ba8823fb127f0c3fd1c4b5c6897a78d04563e1880dffd7",
+   "bytes": 768980,
+   "raw": 4840408,
+   "w": 7564,
+   "h": 4924,
+   "ox": 62,
+   "oy": 62,
+   "ms": 461
+  },
+  {
+   "scale": 8,
+   "file": "70bb4b28282bb82737630aa59f2819868c9c826299fd863ad78e35034098a46b.jrdm.gz",
+   "sha256": "70bb4b28282bb82737630aa59f2819868c9c826299fd863ad78e35034098a46b",
+   "bytes": 1013616,
+   "raw": 6416152,
+   "w": 15004,
+   "h": 9724,
+   "ox": 62,
+   "oy": 62,
+   "ms": 488
+  },
+  {
+   "scale": 16,
+   "file": "aa246005f0923698cd4eed5926d22171546c9b54b96814fe82410928b0e718ea.jrdm.gz",
+   "sha256": "aa246005f0923698cd4eed5926d22171546c9b54b96814fe82410928b0e718ea",
+   "bytes": 1359119,
+   "raw": 8631016,
+   "w": 29884,
+   "h": 19324,
+   "ox": 62,
+   "oy": 62,
+   "ms": 738
+  }
+ ],
+ "made": {
+  "shell": "1.8.192"
+ }
+}
