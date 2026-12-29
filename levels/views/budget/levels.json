@@ -1,0 +1,78 @@
+{
+ "format": "exp7-levels/1",
+ "of": {
+  "path": "views/budget.json",
+  "sha256": "c36f044a8925b8ee0e042af002ab25745edbc9d16fcc8726b072138ca538ee99"
+ },
+ "reach": [
+  0,
+  0,
+  390,
+  923
+ ],
+ "levels": [
+  {
+   "scale": 1,
+   "file": "e453417722432456a48b92fd4f8d3c67f19b9d9d26467918e382ae887b85b366.jrdm.gz",
+   "sha256": "e453417722432456a48b92fd4f8d3c67f19b9d9d26467918e382ae887b85b366",
+   "bytes": 60,
+   "raw": 280,
+   "w": 514,
+   "h": 1047,
+   "ox": 62,
+   "oy": 62,
+   "ms": 4
+  },
+  {
+   "scale": 2,
+   "file": "a412cf2a86169976d0249308a2e4844c39a39bc628ae8291e7d0a5a516235afc.jrdm.gz",
+   "sha256": "a412cf2a86169976d0249308a2e4844c39a39bc628ae8291e7d0a5a516235afc",
+   "bytes": 60,
+   "raw": 280,
+   "w": 904,
+   "h": 1970,
+   "ox": 62,
+   "oy": 62,
+   "ms": 0
+  },
+  {
+   "scale": 4,
+   "file": "2877d4c0c6b199dcba6d0b77ce702f2c8a64be209a93453d0f67605a5500401c.jrdm.gz",
+   "sha256": "2877d4c0c6b199dcba6d0b77ce702f2c8a64be209a93453d0f67605a5500401c",
+   "bytes": 60,
+   "raw": 280,
+   "w": 1684,
+   "h": 3816,
+   "ox": 62,
+   "oy": 62,
+   "ms": 1
+  },
+  {
+   "scale": 8,
+   "file": "2e1e558def62741f435ff213ce937b8306f7dae0691df9e42ff883feedc88ea7.jrdm.gz",
+   "sha256": "2e1e558def62741f435ff213ce937b8306f7dae0691df9e42ff883feedc88ea7",
+   "bytes": 61,
+   "raw": 280,
+   "w": 3244,
+   "h": 7508,
+   "ox": 62,
+   "oy": 62,
+   "ms": 1
+  },
+  {
+   "scale": 16,
+   "file": "a4b47c1c375cc1a0cb04eef93e43a6033af35e147b804c2e30b357ab26e4c333.jrdm.gz",
+   "sha256": "a4b47c1c375cc1a0cb04eef93e43a6033af35e147b804c2e30b357ab26e4c333",
+   "bytes": 61,
+   "raw": 280,
+   "w": 6364,
+   "h": 14892,
+   "ox": 62,
+   "oy": 62,
+   "ms": 1
+  }
+ ],
+ "made": {
+  "shell": "1.8.221"
+ }
+}
