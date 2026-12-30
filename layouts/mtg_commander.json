@@ -3,8 +3,8 @@
  "id": "mtg_commander",
  "name": "MTG Commander",
  "board": {
-  "w": 9,
-  "h": 19.5
+  "h": 19.5,
+  "w": 9
  },
  "pages": [
   "page1",
@@ -12,14 +12,44 @@
  ],
  "boxes": [
   {
-   "id": "box2",
-   "name": "MTG Arena style game, but in the commander format not brawl",
+   "id": "box4",
+   "name": "Tool bar in the game",
    "box": {
     "x": 0,
     "y": 0,
     "w": 1200,
-    "h": 2700,
+    "h": 300,
     "turn": 0
+   },
+   "depth": 7,
+   "page": "page2",
+   "kind": "html",
+   "content": "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><style>\n*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}\nhtml,body{margin:0;height:100%;overflow:hidden;background:#14110f;user-select:none;-webkit-user-select:none;touch-action:manipulation}\n#bar{display:flex;gap:16px;height:100%;padding:40px 24px;font:700 68px/1 Palatino,'Palatino Linotype','Iowan Old Style',serif}\nbutton{all:unset;box-sizing:border-box;flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:26px;border-radius:44px;background:#2b2521;color:#fff;cursor:pointer;white-space:nowrap}\nbutton[aria-current]{background:#ffe7ad;color:#14110f}button:active{filter:brightness(1.25)}button:focus-visible{outline:8px solid #fff;outline-offset:-14px}\nsvg{width:84px;height:84px;flex:none;fill:none;stroke:currentColor;stroke-width:7;stroke-linejoin:round;stroke-linecap:round}\n</style><body><div id=\"bar\" role=\"toolbar\" aria-label=\"View\">\n<button id=\"life\"><svg viewBox=\"0 0 84 84\"><path d=\"M42 72C18 54 10 42 10 29a16 16 0 0 1 32-4 16 16 0 0 1 32 4c0 13-8 25-32 43Z\"/></svg>Life totals</button>\n<button aria-current=\"page\" id=\"game\"><svg viewBox=\"0 0 84 84\"><rect x=\"30\" y=\"12\" width=\"40\" height=\"56\" rx=\"7\"/><path d=\"M22 20 13 23a6 6 0 0 0-4 8l12 38a6 6 0 0 0 7 4l10-3\"/></svg>Game</button></div>\n<script>\n/* Game is the page this bar is on; Life totals opens the other one. The game goes on where it was: both keep their place while the other is shown */\ndocument.getElementById('life').addEventListener('click', () => exp7.page('page1'));\ndocument.getElementById('game').addEventListener('click', () => exp7.page('page2'));\n</script>\n"
+  },
+  {
+   "id": "box3",
+   "name": "Tool bar",
+   "box": {
+    "x": 0,
+    "y": 0,
+    "w": 1200,
+    "h": 300,
+    "turn": 0
+   },
+   "depth": 6,
+   "page": "page1",
+   "kind": "html",
+   "content": "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><style>\n*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}\nhtml,body{margin:0;height:100%;overflow:hidden;background:#14110f;user-select:none;-webkit-user-select:none;touch-action:manipulation}\n#bar{display:flex;gap:16px;height:100%;padding:40px 24px;font:700 68px/1 Palatino,'Palatino Linotype','Iowan Old Style',serif}\nbutton{all:unset;box-sizing:border-box;flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:26px;border-radius:44px;background:#2b2521;color:#fff;cursor:pointer;white-space:nowrap}\nbutton[aria-current]{background:#ffe7ad;color:#14110f}button:active{filter:brightness(1.25)}button:focus-visible{outline:8px solid #fff;outline-offset:-14px}\nsvg{width:84px;height:84px;flex:none;fill:none;stroke:currentColor;stroke-width:7;stroke-linejoin:round;stroke-linecap:round}\n</style><body><div id=\"bar\" role=\"toolbar\" aria-label=\"View\">\n<button aria-current=\"page\" id=\"life\"><svg viewBox=\"0 0 84 84\"><path d=\"M42 72C18 54 10 42 10 29a16 16 0 0 1 32-4 16 16 0 0 1 32 4c0 13-8 25-32 43Z\"/></svg>Life totals</button>\n<button id=\"game\"><svg viewBox=\"0 0 84 84\"><rect x=\"30\" y=\"12\" width=\"40\" height=\"56\" rx=\"7\"/><path d=\"M22 20 13 23a6 6 0 0 0-4 8l12 38a6 6 0 0 0 7 4l10-3\"/></svg>Game</button></div>\n<script>\n/* Life totals is the page this bar is on; Game opens the other one. The game goes on where it was: both keep their place while the other is shown */\ndocument.getElementById('life').addEventListener('click', () => exp7.page('page1'));\ndocument.getElementById('game').addEventListener('click', () => exp7.page('page2'));\n</script>\n"
+  },
+  {
+   "id": "box2",
+   "name": "MTG Arena style game, but in the commander format not brawl",
+   "box": {
+    "w": 1200,
+    "y": 300,
+    "x": 0,
+    "turn": 0,
+    "h": 2300
    },
    "depth": 5,
    "page": "page2",
@@ -30,11 +60,11 @@
    "id": "pics3",
    "name": "Pictures 3",
    "box": {
-    "x": 800,
-    "y": 0,
-    "w": 400,
+    "turn": 0,
     "h": 240,
-    "turn": 0
+    "w": 400,
+    "y": 0,
+    "x": 800
    },
    "depth": 4,
    "page": "page2",
@@ -45,11 +75,11 @@
    "id": "pics2",
    "name": "Pictures 2",
    "box": {
-    "x": 400,
+    "turn": 0,
     "y": 0,
     "w": 400,
     "h": 240,
-    "turn": 0
+    "x": 400
    },
    "depth": 3,
    "page": "page2",
@@ -60,11 +90,11 @@
    "id": "pics1",
    "name": "Pictures 1",
    "box": {
-    "x": 0,
+    "turn": 0,
     "y": 0,
     "w": 400,
     "h": 240,
-    "turn": 0
+    "x": 0
    },
    "depth": 2,
    "page": "page2",
@@ -76,9 +106,9 @@
    "name": "MTG Commander",
    "box": {
     "x": 0,
-    "y": 0,
+    "y": 300,
     "w": 1200,
-    "h": 2600,
+    "h": 2300,
     "turn": 0
    },
    "depth": 1,
